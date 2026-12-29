@@ -1,0 +1,21 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  background: #0b1020;
+  min-width: 320px;
+}
+
+button {
+  font-family: inherit;
+  transition: background 0.2s ease, opacity 0.2s ease;
+}
+
+a {
+  text-decoration: none;
+}

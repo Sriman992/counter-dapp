@@ -1,0 +1,19 @@
+
+{
+  "name": "counter-dapp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A decentralized counter application built with Solidity, Ethereum, Hardhat, React and Ethers.js.",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy:sepolia": "hardhat run scripts/deploy-counter.js --network sepolia"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^6.1.2",
+    "hardhat": "^2.30.0"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10"
+  }
+}

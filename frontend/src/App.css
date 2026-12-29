@@ -1,0 +1,161 @@
+
+.app {
+  min-height: 100vh;
+  background: #0b1020;
+  color: #ffffff;
+}
+
+.navbar {
+  height: 80px;
+  padding: 0 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #202942;
+}
+
+.navbar h2 {
+  font-size: 22px;
+  letter-spacing: -0.5px;
+}
+
+.wallet-button {
+  background: #7257e8;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.wallet-button:hover {
+  background: #846df2;
+}
+
+.counter-container {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.network-label {
+  color: #a78bfa;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.counter-container h1 {
+  font-size: 42px;
+  margin: 12px 0 35px;
+}
+
+.counter-card {
+  width: 100%;
+  max-width: 420px;
+  background: #151d32;
+  border: 1px solid #293550;
+  border-radius: 20px;
+  padding: 35px;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+}
+
+.counter-label {
+  color: #9caac2;
+  font-size: 15px;
+}
+
+.count-display {
+  font-size: 80px;
+  font-weight: 700;
+  margin: 20px 0 30px;
+  color: #a78bfa;
+}
+
+.counter-actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.counter-actions button {
+  width: 65px;
+  height: 55px;
+  border: none;
+  border-radius: 12px;
+  background: #7257e8;
+  color: white;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.counter-actions button:hover {
+  background: #846df2;
+}
+
+button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.reset-button {
+  width: 100%;
+  margin-top: 22px;
+  padding: 13px;
+  border: 1px solid #47516b;
+  border-radius: 10px;
+  background: transparent;
+  color: white;
+  cursor: pointer;
+}
+
+.reset-button:hover {
+  background: #222d46;
+}
+
+.status {
+  color: #a78bfa;
+  margin-top: 20px;
+}
+
+.error {
+  color: #fb7185;
+  margin-top: 15px;
+  overflow-wrap: anywhere;
+}
+
+.transaction-link {
+  display: block;
+  color: #a78bfa;
+  margin-top: 18px;
+  font-size: 14px;
+}
+
+.footer-text {
+  color: #78849c;
+  font-size: 13px;
+  margin-top: 30px;
+}
+
+@media (max-width: 500px) {
+  .navbar {
+    padding: 0 5%;
+  }
+
+  .navbar h2 {
+    font-size: 18px;
+  }
+
+  .counter-container h1 {
+    font-size: 32px;
+  }
+
+  .counter-card {
+    padding: 25px;
+  }
+}
